@@ -17,6 +17,7 @@ Contributions welcome (PRs). Links marked 🟢 are **free / open data**, 🔵 **
 - 🟢 **Netherlands — WOZ Waardeloket** — official property valuations. https://www.wozwaardeloket.nl/
 - 🟢 **USA — county assessor / recorder offices** — sold prices & assessments (per-county, fragmented).
 - 🟢 **Sweden — SCB / Norway — SSB / etc.** — national statistics offices publish house-price indices.
+- 🟢 **Japan — Tokyo Condo Explorer (free sample)** — 1,000 recorded 2025 Tokyo condo transactions (MLIT source data) with an English guide and analysis code; the maintainer also offers a paid full dataset of 78,601 records. https://github.com/japandigitalworks/tokyo-condo-explorer
 
 ## Listing portals by country
 | Country | Portal(s) |
