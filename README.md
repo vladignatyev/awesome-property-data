@@ -16,6 +16,7 @@ Contributions welcome (PRs). Links marked 🟢 are **free / open data**, 🔵 **
 - 🟢 **UK — Registers of Scotland** — Scottish sold prices (gated). https://www.ros.gov.uk/
 - 🟢 **Netherlands — WOZ Waardeloket** — official property valuations. https://www.wozwaardeloket.nl/
 - 🟢 **USA — county assessor / recorder offices** — sold prices & assessments (per-county, fragmented).
+- 🟢 **USA (Tampa Bay, FL) — Sunshine File** — seven free CC BY 4.0 CSVs joining Hillsborough & Pinellas County public records: area profiles (98 ZIPs + 343 neighbourhoods), sales/permits by year since 2000, NFIP flood claims by ZIP, evacuation/flood-zone counts, permits by month. Rebuilt nightly, no registration. https://sunshinefile.com/data
 - 🟢 **Sweden — SCB / Norway — SSB / etc.** — national statistics offices publish house-price indices.
 
 ## Listing portals by country
